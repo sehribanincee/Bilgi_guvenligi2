@@ -1,0 +1,52 @@
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 757-372-798
+INFO:werkzeug: * Detected change in 'C:\\Users\\USER\\OneDrive\\Desktop\\bilgi_güvenligi2\\app.py', reloading
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 757-372-798
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:51:52] "[31m[1mGET /register HTTP/1.1[0m" 405 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:52:31] "[35m[1mPOST /register HTTP/1.1[0m" 201 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:52:56] "POST /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:54:01] "[31m[1mDELETE /user/1 HTTP/1.1[0m" 401 -
+INFO:root:YETKÝSÝZ ERÝÞÝM: hilal kullanýcýsý 1 IDsini silmeye çalýþtý.
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:54:42] "[31m[1mDELETE /user/1 HTTP/1.1[0m" 403 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:57:29] "POST /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 16:58:35] "DELETE /user/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:04:58] "[31m[1mDELETE /user/1 HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:05:37] "[31m[1mDELETE /user/1 HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:06:01] "[31m[1mGET /profile HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:06:13] "GET /profile HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:06:22] "DELETE /user/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:07:06] "GET /profile HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:07:21] "[33mDELETE /user HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [30/Apr/2026 17:07:29] "DELETE /user/1 HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\USER\\OneDrive\\Desktop\\bilgi_güvenligi2\\app.py', reloading
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 757-372-798
+INFO:werkzeug: * Detected change in 'C:\\Users\\USER\\OneDrive\\Desktop\\bilgi_güvenligi2\\app.py', reloading
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 757-372-798
+INFO:werkzeug: * Detected change in 'C:\\Users\\USER\\OneDrive\\Desktop\\bilgi_güvenligi2\\app.py', reloading
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 757-372-798
+INFO:werkzeug: * Detected change in 'C:\\Users\\USER\\OneDrive\\Desktop\\bilgi_güvenligi2\\app.py', reloading
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 757-372-798
+INFO:werkzeug: * Detected change in 'C:\\Users\\USER\\OneDrive\\Desktop\\bilgi_güvenligi2\\app.py', reloading
+2026-04-30 17:17:38,855 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-30 17:17:38,856 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-30 17:17:38,858 - INFO -  * Restarting with stat
+2026-04-30 17:17:39,436 - WARNING -  * Debugger is active!
+2026-04-30 17:17:39,441 - INFO -  * Debugger PIN: 757-372-798
+2026-04-30 17:19:17,188 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-30 17:19:17,189 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-30 17:19:17,191 - INFO -  * Restarting with stat
+2026-04-30 17:19:17,727 - WARNING -  * Debugger is active!
+2026-04-30 17:19:17,730 - INFO -  * Debugger PIN: 757-372-798
+2026-04-30 17:21:59,335 - INFO - 127.0.0.1 - - [30/Apr/2026 17:21:59] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-04-30 17:22:12,712 - INFO - 127.0.0.1 - - [30/Apr/2026 17:22:12] "[35m[1mPOST /register HTTP/1.1[0m" 201 -
+2026-04-30 17:22:22,581 - INFO - 127.0.0.1 - - [30/Apr/2026 17:22:22] "POST /login HTTP/1.1" 200 -
+2026-04-30 17:23:46,175 - INFO - 127.0.0.1 - - [30/Apr/2026 17:23:46] "GET /profile HTTP/1.1" 200 -
+2026-04-30 17:24:42,689 - INFO - 127.0.0.1 - - [30/Apr/2026 17:24:42] "POST /logout HTTP/1.1" 200 -
+2026-04-30 17:25:02,520 - INFO - 127.0.0.1 - - [30/Apr/2026 17:25:02] "[31m[1mGET /profile HTTP/1.1[0m" 401 -
